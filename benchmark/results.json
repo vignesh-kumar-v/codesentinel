@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-03-31T23:39:11.440811+00:00",
+  "files": {
+    "security.py": {
+      "category": "Security",
+      "result": {
+        "status": "incomplete",
+        "tests_passed": 6,
+        "tests_total": 8,
+        "attempts": 5,
+        "errors": []
+      }
+    },
+    "error_handling.py": {
+      "category": "Error Handling",
+      "result": {
+        "status": "incomplete",
+        "tests_passed": 9,
+        "tests_total": 10,
+        "attempts": 5,
+        "errors": []
+      }
+    },
+    "type_safety.py": {
+      "category": "Type Safety",
+      "result": {
+        "status": "complete",
+        "tests_passed": 8,
+        "tests_total": 8,
+        "attempts": 1,
+        "errors": []
+      }
+    },
+    "logic_errors.py": {
+      "category": "Logic Errors",
+      "result": {
+        "status": "incomplete",
+        "tests_passed": 3,
+        "tests_total": 8,
+        "attempts": 5,
+        "errors": []
+      }
+    },
+    "resource_leaks.py": {
+      "category": "Resource Leaks",
+      "result": {
+        "status": "incomplete",
+        "tests_passed": 2,
+        "tests_total": 5,
+        "attempts": 5,
+        "errors": []
+      }
+    },
+    "division.py": {
+      "category": "Division",
+      "result": {
+        "status": "complete",
+        "tests_passed": 8,
+        "tests_total": 8,
+        "attempts": 1,
+        "errors": []
+      }
+    },
+    "input_validation.py": {
+      "category": "Input Validation",
+      "result": {
+        "status": "complete",
+        "tests_passed": 8,
+        "tests_total": 8,
+        "attempts": 1,
+        "errors": []
+      }
+    },
+    "complexity.py": {
+      "category": "Complexity",
+      "result": {
+        "status": "complete",
+        "tests_passed": 1,
+        "tests_total": 1,
+        "attempts": 1,
+        "errors": []
+      }
+    },
+    "missing_docs.py": {
+      "category": "Missing Docs",
+      "result": {
+        "status": "incomplete",
+        "tests_passed": 2,
+        "tests_total": 4,
+        "attempts": 5,
+        "errors": []
+      }
+    },
+    "mixed_bugs.py": {
+      "category": "Mixed Bugs",
+      "result": {
+        "status": "incomplete",
+        "tests_passed": 5,
+        "tests_total": 8,
+        "attempts": 5,
+        "errors": []
+      }
+    }
+  }
+}

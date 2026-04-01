@@ -1,0 +1,10 @@
+venv312/
+__pycache__/
+*.egg-info/
+*.pyc
+dist/
+build/
+.env
+benchmark/run_log*.txt
+/tmp/
+*.log.claude/

@@ -1,0 +1,48 @@
+functions:
+  current_datetime:
+    _type: current_datetime
+  codesentinel:
+    _type: codesentinel
+    max_line_length: 100
+  test_generator:
+    _type: test_generator
+    code_llm_name: code_llm
+  patch_generator:
+    _type: patch_generator
+    reasoning_llm_name: reasoning_llm
+  sandbox_test_runner:
+    _type: sandbox_test_runner
+    timeout_seconds: 30
+    max_output_chars: 3000
+  self_healing_patch:
+    _type: self_healing_patch
+    reasoning_llm_name: reasoning_llm
+    max_attempts: 5
+    timeout_seconds: 30
+    max_output_chars: 3000
+  github_pr_fetcher:
+    _type: github_pr_fetcher
+    max_files: 5
+
+llms:
+  orchestrator_llm:
+    _type: nim
+    model_name: meta/llama-3.1-70b-instruct
+    temperature: 0.0
+  code_llm:
+    _type: nim
+    model_name: qwen/qwen2.5-coder-32b-instruct
+    temperature: 0.2
+  reasoning_llm:
+    _type: nim
+    model_name: nvidia/llama-3.3-nemotron-super-49b-v1
+    temperature: 0.0
+
+workflow:
+  _type: react_agent
+  llm_name: orchestrator_llm
+  tool_names: [codesentinel, self_healing_patch, github_pr_fetcher]
+  verbose: true
+  retry_parsing_errors: true
+  parse_agent_response_max_retries: 3
+  max_iterations: 15
